@@ -66,6 +66,19 @@ Em vez de utilizar apenas o `ILogger` padrão do .NET, foi implementado um siste
   
 ---
 
+### Configuração
+
+A string de conexão com o banco não fica no repositório. Defina-a na sua máquina com o User Secrets do .NET, a partir da raiz do repositório:
+
+```bash
+cd ApiMetasAnalistas
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Server=SEU_SERVIDOR;Database=METAS_DB;User Id=SEU_USUARIO;Password=SUA_SENHA;TrustServerCertificate=True;"
+```
+
+O User Secrets só é carregado no ambiente `Development`, que já é o padrão do `launchSettings.json`.
+
+---
+
 ### Tecnologias
  
 | Tecnologia | Versão | Papel no projeto |
@@ -144,6 +157,19 @@ Em vez de utilizar apenas o `ILogger` padrão do .NET, foi implementado um siste
 
 ---
  
+### Configuration
+
+The database connection string is not stored in the repository. Set it on your machine with .NET User Secrets, from the repository root:
+
+```bash
+cd ApiMetasAnalistas
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Server=SEU_SERVIDOR;Database=METAS_DB;User Id=SEU_USUARIO;Password=SUA_SENHA;TrustServerCertificate=True;"
+```
+
+Replace `SEU_SERVIDOR`, `SEU_USUARIO` and `SUA_SENHA` with your server, user and password. User Secrets are only loaded in the `Development` environment, which is already the default in `launchSettings.json`.
+
+---
+
 ### 🛠️ Technologies
  
 | Technology | Version | Role in the project |
